@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import { createClient } from "@/lib/supabase/server";
 import type { Course } from "@/types/database";
-import { CoursesPage } from "./CoursesPage.tsx";
+import { CoursesPage } from "./CoursesPage";
 
 export const dynamic = "force-dynamic";
 
